@@ -1,6 +1,6 @@
 {
   "mhalo_root": "LRA",
-  "model_path": "models/output_hacl_7types",
+  "model_path": "",
   "lra_model_path": "",
   "device": "cuda",
   "dataset": "test",
@@ -9,7 +9,7 @@
   "annotation_attempts": 3,
   "image_root": "",
   "path_mappings": [],
-  "hra_model_path": "models/hra_model_v4",
+  "hra_model_path": "",
   "lra_consistency_samples": 5,
   "hra_threshold": 0.5,
   "localization_enabled": true,
