@@ -1,5 +1,5 @@
 {
-  "mhalo_root": "MHALO",
+  "mhalo_root": "LRA",
   "model_path": "models/output_hacl_7types",
   "lra_model_path": "",
   "device": "cuda",
