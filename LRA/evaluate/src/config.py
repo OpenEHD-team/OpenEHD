@@ -1,5 +1,8 @@
 
 from dataclasses import dataclass
+from pathlib import Path
+
+EVALUATE_DIR = Path(__file__).resolve().parents[1]
 
 @dataclass
 class DatasetConfig:
@@ -523,28 +526,28 @@ DATASET_CONFIGS = {
     ),
     "POPE": DatasetConfig(
         name="pope",
-        data_path="/home/wddisk/wxc/MHALO/evaluate/lra_input_pope.json",
+        data_path="data_path=str(EVALUATE_DIR / "lra_input_pope.json")",
         output_path="results/pope_evaluation.json",
         system_message=BASIC_COMPRESSED_SYSTEM_MESSAGE,
         user_prompt_template=BASIC_USER_PROMPT_TEMPLATE
     ),
     "MME": DatasetConfig(
         name="mme",
-        data_path="/home/wddisk/wxc/MHALO/evaluate/lra_input_mme.json",
+        data_path=str(EVALUATE_DIR / "lra_input_mme.json"),
         output_path="results/mme_evaluation.json",
         system_message=BASIC_COMPRESSED_SYSTEM_MESSAGE,
         user_prompt_template=BASIC_USER_PROMPT_TEMPLATE
     ),
     "HALLUSIONBENCH": DatasetConfig(
         name="hallusionbench",
-        data_path="/home/wddisk/wxc/MHALO/evaluate/lra_input_enhanced.json",
+        data_path=str(EVALUATE_DIR / "lra_input_enhanced.json"),
         output_path="results/hallusionbench_evaluation.json",
         system_message=BASIC_COMPRESSED_SYSTEM_MESSAGE,
         user_prompt_template=BASIC_USER_PROMPT_TEMPLATE
     ),
     "MMHALBENCH": DatasetConfig(
         name="mmhalbench",
-        data_path="/home/wddisk/wxc/MHALO/evaluate/lra_input_enhanced.json",
+        data_path=str(EVALUATE_DIR / "lra_input_enhanced.json"),
         output_path="results/mmhalbench_evaluation.json",
         system_message=BASIC_COMPRESSED_SYSTEM_MESSAGE,
         user_prompt_template=BASIC_USER_PROMPT_TEMPLATE
