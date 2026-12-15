@@ -6,10 +6,10 @@ Upstream project: https://github.com/walkeralan123/MHALO
 
 The project maintainers supplied the modified runtime files included here:
 
-- MHALO/faithscore.py
-- MHALO/evaluate/src/config.py
-- MHALO/evaluate/src/local_models_fac1.py
-- MHALO/evaluate/src/local_models.py
+- LRA/faithscore.py
+- LRA/evaluate/src/config.py
+- LRA/evaluate/src/local_models_fac1.py
+- LRA/evaluate/src/local_models.py
 
 These are the integration versions used by this Demo. Attribution is retained
 for the upstream project. The root MIT license covers contributor-owned
