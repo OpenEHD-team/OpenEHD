@@ -1,0 +1,8 @@
+[
+  {
+    "id": "shapes_01",
+    "image_path": "images/example_shapes.png",
+    "question": "What color is the square?",
+    "answer": "The square is blue."
+  }
+]
