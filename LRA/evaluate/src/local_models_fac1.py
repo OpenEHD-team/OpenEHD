@@ -1,5 +1,3 @@
-# /home/wddisk/wxc/MHALO/evaluate/src/local_models.py
-
 import torch
 import base64
 import logging
