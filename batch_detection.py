@@ -57,7 +57,7 @@ def run_batch(entries, settings, output_dir, pipeline_factory, resume=False,
     root = Path(__file__).resolve().parent
     code = {str(p.relative_to(root)): file_hash(p) for p in sorted(root.rglob('*.py'))
             if 'outputs' not in p.relative_to(root).parts and 'tests' not in p.relative_to(root).parts}
-    external = Path(settings.get('mhalo_root', root / 'MHALO'))
+    external = Path(settings.get('mhalo_root', root / 'LRA'))
     for name in ('faithscore.py', 'evaluate/src/local_models.py',
                  'evaluate/src/local_models_fac1.py', 'evaluate/src/config.py'):
         p = external / name
