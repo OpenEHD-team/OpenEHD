@@ -8,7 +8,7 @@
 ## 发布内容
 
 包含运行代码和自制几何图形示例。模型权重、完整数据、历史输出、
-缓存和备份已排除。项目内附修改后的 MHALO 运行代码。
+缓存和备份已排除。
 
 ## 环境
 
@@ -37,7 +37,7 @@ FAC/LRA 检查点和 HRA V4 权重，并在 demo_config.json 中配置本地路�
     OpenEHD/
     ├── app.py
     ├── demo_config.json
-    ├── MHALO/
+    ├── LRA/
     │   ├── faithscore.py
     │   └── evaluate/src/
     │       ├── config.py
@@ -64,7 +64,7 @@ FAC/LRA 本地模型目录应包含完整检查点配套文件。检查软链接
 在 demo_config.json 中设置以下字段，并保留其余配置：
 
     {
-      "mhalo_root": "MHALO",
+      "mhalo_root": "LRA",
       "model_path": "models/output_hacl_7types",
       "lra_model_path": "",
       "hra_model_path": "models/hra_model_v4"
