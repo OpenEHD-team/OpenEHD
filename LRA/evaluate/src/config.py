@@ -526,7 +526,7 @@ DATASET_CONFIGS = {
     ),
     "POPE": DatasetConfig(
         name="pope",
-        data_path="data_path=str(EVALUATE_DIR / "lra_input_pope.json")",
+        data_path=str(EVALUATE_DIR / "lra_input_pope.json"),
         output_path="results/pope_evaluation.json",
         system_message=BASIC_COMPRESSED_SYSTEM_MESSAGE,
         user_prompt_template=BASIC_USER_PROMPT_TEMPLATE
