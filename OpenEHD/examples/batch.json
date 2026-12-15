@@ -1,8 +1,0 @@
-[
-  {
-    "sample_id": "shapes_01",
-    "image_path": "../images/example_shapes.png",
-    "question": "What color is the square?",
-    "model_answer": "The square is blue."
-  }
-]
