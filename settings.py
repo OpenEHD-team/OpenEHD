@@ -9,7 +9,7 @@ def load_settings(path=None):
     target = Path(path or os.environ.get('DEMO_CONFIG', ROOT / 'demo_config.json'))
     config = json.loads(target.read_text(encoding='utf-8')) if target.is_file() else {}
     defaults = {
-        'mhalo_root': str(ROOT.parent / 'MHALO'),
+        'mhalo_root': str(ROOT / 'LRA'),
         'model_path': '', 'lra_model_path': '', 'device': 'cuda',
         'max_new_tokens': 512, 'annotation_attempts': 3,
         'prompt_method': 'vanilla', 'dataset': 'test', 'image_root': '',
