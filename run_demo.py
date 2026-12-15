@@ -22,7 +22,7 @@ def main():
         for name in ('faithscore.py', 'evaluate/src/local_models_fac1.py',
                      'evaluate/src/local_models.py', 'evaluate/src/config.py'):
             if not (Path(settings['mhalo_root']) / name).is_file():
-                errors.append('Missing MHALO source: ' + name)
+                errors.append('Missing LRA source: ' + name)
         if not settings['model_path'] or not Path(settings['model_path']).is_dir():
             errors.append('Set model_path / HACL_MODEL_PATH to an existing checkpoint directory')
         if settings['lra_model_path'] and not Path(settings['lra_model_path']).is_dir():
